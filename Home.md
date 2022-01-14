@@ -1,5 +1,5 @@
 Welcome to the arch-install wiki!
-<img align="center" alt="arch" src="files/Arch_Start.png" />
+<img align="center" alt="arch" src="https://github.com/klucas27/arch-install/blob/9e4ba4a0e4f4d5d79e4a5f55e507e9ac0f1eaf59/files/Arch_Start.png" />
 <h4>Script para a instalação do Arch Linux</h4> 
 
 <div>
